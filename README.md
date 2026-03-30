@@ -1,4 +1,4 @@
-# 🧩 8-Puzzle Solver com SAT (PySAT)
+# 8-Puzzle Solver com SAT (PySAT)
 
 Este projeto implementa a resolução do problema clássico do **8-Puzzle** utilizando **lógica proposicional** e um **SAT Solver** (PySAT com Glucose3).
 
@@ -49,7 +49,7 @@ pip install python-sat
 
 ### Executar
 
-python nome_do_arquivo.py
+python 8PuzzleSolver.py
 
 ---
 
@@ -59,21 +59,6 @@ python nome_do_arquivo.py
 2. Verifica se é solucionável
 3. Testa soluções com número crescente de movimentos
 4. Exibe solução quando encontrada
-
----
-
-## 🧩 Estrutura
-
-- testaSAT
-- criaInicioSAT
-- criar_variaveis
-- solverInicio
-- solverFinal
-- regrasTransicao
-- regraMovimentos
-- resolvePuzzle
-- printarSolucao
-- executarcodigo
 
 ---
 
